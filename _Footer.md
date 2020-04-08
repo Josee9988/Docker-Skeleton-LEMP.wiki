@@ -1,0 +1,1 @@
+This wiki is entirely made by [Josee9988](https://github.com/Josee9988) to help the community!

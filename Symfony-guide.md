@@ -1,6 +1,4 @@
-In this page, we will be installing Symfony with the 'Docker Skeleton LEMP' environment.
-
-# Symfony with LEMP installation
+# **Symfony installation with the 'Docker Skeleton LEMP' environment!**
 
 1. Clone the repository:
 

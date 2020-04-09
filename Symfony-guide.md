@@ -56,6 +56,10 @@
 
 7. **Move** the Symfony files to the main directory (as the Symfony app would have been created inside a directory and we want these files in the actual one, not inside a folder)
 
+    ```bash
+    cp mySymfonyProjectName/. . -R
+    ```
+
 <p align="center">
   <img width="70%" height="70%" src="https://i.imgur.com/2GPsbnL.png" alt="extract files">
 </p>
